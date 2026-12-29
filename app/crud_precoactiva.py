@@ -40,6 +40,8 @@ def create_update_tramitacion(tramitacion: TramitacionCreate, db: Session):
     
     #try:
     usuario_id = validate_key(tramitacion.llave, db)
+    if not usuario_id:
+        raise HTTPException(status_code=401, detail="Invalid key")
 
     if usuario_id:
         # Intentamos obtener un registro existente con el tramiteBPM
@@ -80,6 +82,8 @@ def get_tramitaciones(db: Session, llave:str,
 
     try:
         usuario_id = validate_key(llave, db)
+        if not usuario_id:
+            raise HTTPException(status_code=401, detail="Invalid key")
         
         if usuario_id:
             
@@ -105,6 +109,8 @@ def get_tramitaciones(db: Session, llave:str,
             tramitaciones = query.all()
             return tramitaciones
 
+    except HTTPException:
+        raise
     except Exception as e:
 
         raise HTTPException(status_code=500, detail=str(e))

@@ -29,4 +29,4 @@ LABEL com.datadoghq.tags.env="dev"
 LABEL com.datadoghq.tags.version="0.1.0"
 
 # Comando para ejecutar la aplicación con workers configurables y keep-alive optimizado
-CMD ["sh", "-c", "ddtrace-run uvicorn app.main:app --host 0.0.0.0 --port 8080 --workers ${UVICORN_WORKERS:-3} --timeout-keep-alive 30 --backlog 2048"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port 8080 --workers ${UVICORN_WORKERS:-3} --timeout-keep-alive 30 --backlog 2048"]

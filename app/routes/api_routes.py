@@ -616,12 +616,16 @@ def tipos_admitidos(api_request: ApiRequestModelInput, db: Session = Depends(get
     
     try:
         usuario_id = validate_key(api_request.llave, db)
+        if not usuario_id:
+            raise HTTPException(status_code=401, detail="Invalid key")
         
         # Registrar la petición
         register_request(usuario_id.id, api_request, 200, db)
 
         return {"status": 200, "data": TIPO_ORDENES}
 
+    except HTTPException:
+        raise
     except Exception as e:
 
         raise HTTPException(status_code=500, detail=str(e))
@@ -631,6 +635,8 @@ def clases_admitidas(api_request: ApiRequestModelInput, db: Session = Depends(ge
     
     try:
         usuario_id = validate_key(api_request.llave, db)
+        if not usuario_id:
+            raise HTTPException(status_code=401, detail="Invalid key")
         
         # Registrar la petición
         register_request(usuario_id.id, api_request, 200, db)
@@ -640,6 +646,8 @@ def clases_admitidas(api_request: ApiRequestModelInput, db: Session = Depends(ge
                 clases.append(clase)
         return {"status": 200, "data": clases}
 
+    except HTTPException:
+        raise
     except Exception as e:
 
         raise HTTPException(status_code=500, detail=str(e))

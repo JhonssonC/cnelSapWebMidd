@@ -35,48 +35,87 @@ def generate_key():
 def hash_password(password: str) -> str:
     return hashlib.sha256(password.encode()).hexdigest()
 
-# Helper para validar la llave
+# Helper para validar la llave (exige que el usuario exista y esté habilitado)
 def validate_key(llave: str, db: Session):
-    
-    user = db.query(models.UserValidation).filter(models.UserValidation.llave == llave).first()
+    if not llave:
+        return None
+    user = (
+        db.query(models.UserValidation)
+        .filter(
+            models.UserValidation.llave == llave,
+            models.UserValidation.habilitado.is_(True),
+        )
+        .first()
+    )
     if user:
         return user
 
+# Helper para validar si una llave ya existe en cualquier usuario
+def exists_key(llave: str, db: Session) -> bool:
+    return (
+        db.query(models.UserValidation)
+        .filter(models.UserValidation.llave == llave)
+        .first()
+        is not None
+    )
+
 # Helper para guardar un Cliente Nuevo
-def generate_user(data: ImputUser, db: Session):
-    if len(data.usuario)>=6 and len(data.clave)>=6:
-        
+def generate_user(
+    data: ImputUser,
+    db: Session,
+    custom_key: str = None,
+    habilitado: bool = True,
+    superuser: bool = False,
+):
+    usuario_clean = (data.usuario or "").strip()
+    llave_final = custom_key.strip() if custom_key and custom_key.strip() else generate_key()
+    if len(usuario_clean) >= 3 and len(data.clave) >= 6:
         new_usr = models.UserValidation(
-            usuario=data.usuario,
+            usuario=usuario_clean,
             clave=hash_password(data.clave),
-            llave=generate_key()
+            llave=llave_final,
+            habilitado=habilitado,
+            superuser=superuser,
         )
         db.add(new_usr)
         db.commit()
-        usr = UserValidationRequest(usuario=data.usuario, clave=data.clave, llave=new_usr.llave)
-        return usr
-    
-# Helper para validar la llave
+        db.refresh(new_usr)
+        return new_usr
+
+# Helper para validar usuario y clave (solo usuarios habilitados)
 def validate_user(usuario: str, clave: str, db: Session):
-    
-    user = db.query(models.UserValidation).filter(models.UserValidation.usuario == usuario, models.UserValidation.clave == hash_password(clave)).first()
+    user = (
+        db.query(models.UserValidation)
+        .filter(
+            models.UserValidation.usuario == usuario,
+            models.UserValidation.clave == hash_password(clave),
+            models.UserValidation.habilitado.is_(True),
+        )
+        .first()
+    )
     if user:
         return user
-    
+
 # Helper para validar si existe el usuario
 def exists_user(usuario: str, db: Session):
-    
     user = db.query(models.UserValidation).filter(models.UserValidation.usuario == usuario).first()
     if user:
         return True
     return False
 
-# Helper para regenerar llave
+# Helper para regenerar llave (solo usuarios habilitados)
 def regenerate_key(data: ImputUser, db: Session):
-    
-    user = db.query(models.UserValidation).filter(models.UserValidation.usuario == data.usuario, models.UserValidation.clave == hash_password(data.clave)).first()
+    user = (
+        db.query(models.UserValidation)
+        .filter(
+            models.UserValidation.usuario == data.usuario,
+            models.UserValidation.clave == hash_password(data.clave),
+            models.UserValidation.habilitado.is_(True),
+        )
+        .first()
+    )
     if user:
-        nueva_llave= generate_key()
+        nueva_llave = generate_key()
         user.llave = nueva_llave
         db.commit()
         return {"usuario": data.usuario, "llave": nueva_llave}

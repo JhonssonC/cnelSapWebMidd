@@ -7,6 +7,20 @@ from pydantic import BaseModel
 class ImputUser(BaseModel):
     usuario: str
     clave: str
+
+class AdminRegisterUser(ImputUser):
+    llave: Optional[str] = None
+    habilitado: bool = True
+    superuser: bool = False
+
+class RegisteredKeyOut(BaseModel):
+    usuario: str
+    llave: str
+    habilitado: bool
+    superuser: bool
+
+    class Config:
+        from_attributes = True
     
 class AportalUser(ImputUser):
     llave: str

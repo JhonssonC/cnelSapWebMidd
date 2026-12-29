@@ -69,7 +69,7 @@ def cerrarSesion(session):
 
     
 def dataSearch(session, dataSearch):
-    url = "http://sar.cnel.gob.ec:9090/aflow/l/es/aflow4/funcion?"
+    url = "http://172.30.1.58:9090/aflow/l/es/aflow4/funcion?"
 
     timestamp_actual = str(int(time.time() * 1000))
     
@@ -81,9 +81,9 @@ def dataSearch(session, dataSearch):
     'Cache-Control': 'no-cache',
     'Connection': 'keep-alive',
     'Content-type': 'application/x-www-form-urlencoded;charset=UTF-8',
-    'Origin': 'http://sar.cnel.gob.ec:9090',
+    'Origin': 'http://172.30.1.58:9090',
     'Pragma': 'no-cache',
-    'Referer': 'http://sar.cnel.gob.ec:9090/aflow/l/es/aflow4/main.jsp?build=543&acceso=true',
+    'Referer': 'http://172.30.1.58:9090/aflow/l/es/aflow4/main.jsp?build=543&acceso=true',
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
     'Cookie': 'JSESSIONID=4cd697e7fd6ffd83161d0cdb1b16; SSID=KEqoU7jEp9q1dLwxkCQhlQxantrnd1WqucMS2iiYSjRQS5GdeREV3amdjJpq56R/gdyvlOyJAUdhUKm/pN/+L5p7AWW9vX2hmgzFwX3bMvwb/MNbqM/zulMb+0Zh0c9L; AJSESSIONID=TAhocKy2NmkiCModZfBJ/oIxdipIIaSqKfU1v+tSbhfmd9C+RhLcnQ==; AJSESSIONID24=P/q0tsc78QQrB5qN3jHoOblbSD8eQ8kUmn9OPctetcaMY4BlCg+uwle2arm+U+s+; JSESSIONID=4f48ee217aadaa7db8bc4ecc9cfb'
     }
@@ -167,7 +167,7 @@ def getKey(session, key, url=""):
 def loginAflowGetKey(session, key, url=""):
     payload = {}
     if url == "":
-        url = f"http://sar.cnel.gob.ec:9090/aflow/l/es/u/0/login?version=aflow4&key={key}&acceso=true"
+        url = f"http://172.30.1.58:9090/aflow/l/es/u/0/login?version=aflow4&key={key}&acceso=true"
 
         headers = {
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
@@ -175,7 +175,7 @@ def loginAflowGetKey(session, key, url=""):
         'Cache-Control': 'no-cache',
         'Connection': 'keep-alive',
         'Pragma': 'no-cache',
-        'Referer': 'http://sar.cnel.gob.ec:9090/aportal/l/es/u/0/aportal.jsp',
+        'Referer': 'http://172.30.1.58:9090/aportal/l/es/u/0/aportal.jsp',
         'Upgrade-Insecure-Requests': '1',
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
         }
@@ -223,7 +223,7 @@ def aPortal(session, url=""):
         }
     else:
         headers = {
-            'Host': 'sar.cnel.gob.ec:9090',
+            'Host': '172.30.1.58:9090',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
             'Accept-Language': 'es-ES,es;q=0.9',
             'Cache-Control': 'no-cache',
@@ -231,7 +231,7 @@ def aPortal(session, url=""):
             'DNT': '1',
             'Pragma': 'no-cache',
             'Priority': 'u=0, i',
-            'Referer': 'http://sar.cnel.gob.ec:9090/aportal/l/es/u/0/index.jsp',
+            'Referer': 'http://172.30.1.58:9090/aportal/l/es/u/0/index.jsp',
             'Upgrade-Insecure-Requests': '1',
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
         }
@@ -277,7 +277,7 @@ def acceso(session, u, c, url=""):
     }
     else:
         headers = {
-            'Host': 'sar.cnel.gob.ec:9090',
+            'Host': '172.30.1.58:9090',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
             'Accept-Language': 'es-ES,es;q=0.9',
             'Cache-Control': 'no-cache',
@@ -285,7 +285,7 @@ def acceso(session, u, c, url=""):
             'DNT': '1',
             'Pragma': 'no-cache',
             'Priority': 'u=0, i',
-            'Referer': 'http://sar.cnel.gob.ec:9090/aportal/l/es/u/0/index.jsp',
+            'Referer': 'http://172.30.1.58:9090/aportal/l/es/u/0/index.jsp',
             'Upgrade-Insecure-Requests': '1',
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
         }
@@ -326,7 +326,7 @@ def index(session, url=""):
         }
     else:
         headers = {
-            'Host': 'sar.cnel.gob.ec:9090',
+            'Host': '172.30.1.58:9090',
             'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
             'Accept-Encoding': 'gzip, deflate',
             'Accept-Language': 'es-ES,es;q=0.9',

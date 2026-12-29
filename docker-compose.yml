@@ -30,9 +30,10 @@ services:
       - "8080"
     extra_hosts:
       - "host.docker.internal:host-gateway"
+      - "sar.cnel.gob.ec:172.30.1.58"
     environment:
       - DATABASE_URL=postgresql+psycopg2://${POSTGRES_USER:-cnel_user}:${POSTGRES_PASSWORD:-cnel_secret_pwd}@db:5432/${POSTGRES_DB:-cnel_midd}
-      - DD_AGENT_HOST=host.docker.internal
+      - DD_TRACE_ENABLED=false
       - TZ=America/Guayaquil
       - UVICORN_WORKERS=${UVICORN_WORKERS:-3}
       - DB_POOL_SIZE=${DB_POOL_SIZE:-10}
