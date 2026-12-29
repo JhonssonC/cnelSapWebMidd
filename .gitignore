@@ -11,3 +11,4 @@ app/__pycache__/database.cpython-311.pyc
 app/routes/__pycache__/api_routes.cpython-311.pyc
 logs/
 headers.txt
+PLAN_INTEGRACION_ODOO_SAP.md

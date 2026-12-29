@@ -1,0 +1,427 @@
+[
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000023',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000023',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "10000000023",
+        "Werks": "1007",
+        "Maktx": "CONECTOR DENTADO ESTANCO 16A95 MM2 (3-4/",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "1224.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z001",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000029',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000029',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "10000000029",
+        "Werks": "1007",
+        "Maktx": "Mensula para cable DMA",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "2857.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z001",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000039',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000039',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "10000000039",
+        "Werks": "1007",
+        "Maktx": "Varilla Cu puesta tierra 12.7 x 1200 mm",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "407.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z001",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000111',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000111',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "10000000111",
+        "Werks": "1007",
+        "Maktx": "Pinza termop anclaje ajus acome 16-35 MM",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "2854.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z001",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000410',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='10000000410',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "10000000410",
+        "Werks": "1007",
+        "Maktx": "DERIVADOR TERMOPLAS CABLE CONCENT 4 AWG",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "1427.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z001",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000003',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000003',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "210000000003",
+        "Werks": "1007",
+        "Maktx": "Canaleta plástica lisa 20 x 20 x 2000mm",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "281.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z021",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000023',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000023',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "210000000023",
+        "Werks": "1007",
+        "Maktx": "Precinto plastico de 350 mm",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "6439.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z021",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000045',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000045',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "210000000045",
+        "Werks": "1007",
+        "Maktx": "TACO FISHER NO 6",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "3183.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z021",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000221',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='210000000221',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "210000000221",
+        "Werks": "1007",
+        "Maktx": "Tornillo ace tripa pato 8x38 mm",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "4025.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z021",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='40000000002',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='40000000002',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "40000000002",
+        "Werks": "1007",
+        "Maktx": "Cable A/hurto Al  AA-8000  2x6 + 1x6 AWG",
+        "Meins": "M",
+        "Beber": "",
+        "Lblab": "4682.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z004",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='40000000038',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='40000000038',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "40000000038",
+        "Werks": "1007",
+        "Maktx": "Cable Cu  600 V  TW  8 AWG  7 hilos",
+        "Meins": "M",
+        "Beber": "",
+        "Lblab": "425.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z004",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000067',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000067',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000067",
+        "Werks": "1007",
+        "Maktx": "ElectrónicoRC-Dir-Borne-Activa-2F3H-100A",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "1.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000103',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000103',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000103",
+        "Werks": "1007",
+        "Maktx": "ElectrónicLCD-Dir-Socke-Activa-1F3H-200A",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "10.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000153',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000153',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000153",
+        "Werks": "1007",
+        "Maktx": "LCD-Prepago-Activa-CL1-2F3H-100A",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "5.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000394',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000394',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000394",
+        "Werks": "1007",
+        "Maktx": "Caja de polica anhur monofa c/tap segur",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "2318.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000466',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000466',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000466",
+        "Werks": "1007",
+        "Maktx": "FLEJE A INOX ALTA SEGURIDAD, O-R",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "89.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000598',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000598',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000598",
+        "Werks": "1007",
+        "Maktx": "ElectroniLCD-Dir-Bor-Activa-2F3H-100A RF",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "534.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000858',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600000858',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600000858",
+        "Werks": "1007",
+        "Maktx": "Electr_LCD-Dir-Bor-Activ-2F3H-100A LP-RF",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "4.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600001008',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='600001008',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "600001008",
+        "Werks": "1007",
+        "Maktx": "LCD-Dir-Born-Act-2F3H-100A LP-IP-Bidi-RF",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "41.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZMED",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000004',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000004',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "650000004",
+        "Werks": "1007",
+        "Maktx": "Sello-policarbonato_blanco",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "6799.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZSEL",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000028',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000028',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "650000028",
+        "Werks": "1007",
+        "Maktx": "Sello_omni ring_perno y tambor_blanco",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "20.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZSEL",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000031',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='650000031',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "650000031",
+        "Werks": "1007",
+        "Maktx": "Sello_ratchet_policarbonato_amarillo",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "25.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "ZSEL",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000012',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000012',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "80000000012",
+        "Werks": "1007",
+        "Maktx": "Fusible neozed 63 A  mod INF 63",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "2775.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z008",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000041',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000041',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "80000000041",
+        "Werks": "1007",
+        "Maktx": "Interrup. termomag. 2P-40 A riel DIN",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "66.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z008",
+        "Postp": "L"
+    },
+    {
+        "__metadata": {
+            "id": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000073',Werks='1007')",
+            "uri": "https://sapgw.redenergia.gob.ec:8200/sap/opu/odata/SAP/ZWMGS_ORDER_GEST_SRV/matnrSet(Matnr='80000000073',Werks='1007')",
+            "type": "ZWMGS_ORDER_GEST_SRV.matnr"
+        },
+        "Arbpl": "",
+        "Matnr": "80000000073",
+        "Werks": "1007",
+        "Maktx": "Portafusible aereo encapsulado",
+        "Meins": "C/U",
+        "Beber": "",
+        "Lblab": "2779.000",
+        "Name1": "CNEL UN EL ORO EP",
+        "Mtart": "Z008",
+        "Postp": "L"
+    }
+]

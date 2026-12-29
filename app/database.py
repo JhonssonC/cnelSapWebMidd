@@ -181,11 +181,13 @@ def _migrate_from_sqlite_if_needed(pg_conn):
 
             cols = tbl["columns"]
             quoted_cols = ", ".join(f'"{c}"' for c in cols)
-            placeholders = ", ".join(f":{c}" for c in cols)
-            insert_stmt = text(f'INSERT INTO "{tname}" ({quoted_cols}) VALUES ({placeholders})')
 
             sqlite_cur.execute(f'SELECT {quoted_cols} FROM "{tname}"')
             total_migrated = 0
+            raw_cur = pg_conn.connection.cursor()
+            insert_sql = f'INSERT INTO "{tname}" ({quoted_cols}) VALUES %s'
+            from psycopg2.extras import execute_values
+
             while True:
                 rows = sqlite_cur.fetchmany(5000)
                 if not rows:
@@ -193,17 +195,18 @@ def _migrate_from_sqlite_if_needed(pg_conn):
                 batch = []
                 datetime_cols = {"fechahora", "last_saved", "last_used"}
                 for row in rows:
-                    record = {}
+                    tuple_vals = []
                     for idx, col_name in enumerate(cols):
                         val = row[idx]
                         if col_name in tbl["bool_cols"] and val is not None:
                             val = bool(val)
                         elif col_name in datetime_cols and val == "":
                             val = None
-                        record[col_name] = val
-                    batch.append(record)
-                pg_conn.execute(insert_stmt, batch)
+                        tuple_vals.append(val)
+                    batch.append(tuple(tuple_vals))
+                execute_values(raw_cur, insert_sql, batch, page_size=2000)
                 total_migrated += len(batch)
+            raw_cur.close()
 
             if total_migrated > 0:
                 logger.info(f"Migrados {total_migrated} registros desde SQLite a PostgreSQL en tabla '{tname}'.")
